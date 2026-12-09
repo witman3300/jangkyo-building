@@ -186,8 +186,10 @@
               <option value="images/floorplan-22f.png">22층 평면도</option>
               <option value="images/floorplan-21f.png">21층 평면도</option>
               <option value="images/floorplan-11-20f.png">20~11층 평면도</option>
+              <option value="images/floorplan-10f.png">10층 평면도</option>
               <option value="images/floorplan-8f.png">8층 평면도</option>
               <option value="images/floorplan-7f.png">7층 평면도</option>
+              <option value="images/floorplan-2f.png">2층 평면도</option>
               <option value="images/floorplan-1f.png">지상1층 평면도</option>
               <option value="images/floorplan-b1.png">지하1층 평면도</option>
               <option value="images/floorplan-b1-ext.png">지하1층 평면도(기업은행 확장)</option>
@@ -317,13 +319,12 @@
 
       /* 전체 층별 요약도(floorplan-full.gif, 711×1192)는 2열 4줄로 층별 그림이 놓여 있다.
          맨 위 안내 문구 줄(높이 약 40px) 아래를 4줄로 나누고, 가운데에서 좌우를 나눈다.
-         2층은 따로 그린 평면도가 없어 null — 그 칸은 요약도를 그대로 크게 띄운다.
          9~14층·15~20층은 "20~11층 평면도", 21~26층 오피스텔은 "26~23층 평면도"가 가장 가깝다. */
       var SUMMARY_SRC = 'images/floorplan-full.gif';
       var SUMMARY_TOP = 40 / 1192;
       var SUMMARY_CELLS = [
         ['images/floorplan-mall-b1.png', 'images/floorplan-1f.png'],   // 상가 · 1층
-        [null, 'images/floorplan-7f.png'],                              // 2층 · 7층 식당가
+        ['images/floorplan-2f.png', 'images/floorplan-7f.png'],        // 2층 · 7층 식당가
         ['images/floorplan-8f.png', 'images/floorplan-11-20f.png'],    // 8층 식당가 · 사무실(9~14층)
         ['images/floorplan-11-20f.png', 'images/floorplan-23-26f.png'] // 사무실(15~20층) · 오피스텔(21~26층)
       ];
